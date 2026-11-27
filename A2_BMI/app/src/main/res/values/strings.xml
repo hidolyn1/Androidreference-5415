@@ -1,0 +1,68 @@
+<!-- 功能：集中定义可被其他文件引用的文字、颜色和样式。 -->
+<resources>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="app_name"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="app_name">BMI</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_height"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_height">Height (cm)</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_weight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_weight">Weight (kg)</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_age"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_age">Age (years)</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_gender"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_gender">Gender:</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_male"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_male">Male</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_female"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_female">Female</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_btn"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_btn">See BMI Report Now</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_result"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_result">Your BMI value is</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_warning">Height/Weight/Age cannot be empty.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_gender_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_gender_warning">Please select a gender.</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_underweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_underweight">Underweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_normal"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_normal">Normal range</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_overweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_overweight">Overweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_obese"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_obese">Obese</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_severe_underweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_severe_underweight">Severely Underweight!\nPlease consult a doctor.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_underweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_underweight">Underweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_normal"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_normal">Acceptable Weight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_overweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_overweight">Overweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_severe_overweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_severe_overweight">Severely Overweight!\nPlease consult a doctor.</string>
+</resources>
