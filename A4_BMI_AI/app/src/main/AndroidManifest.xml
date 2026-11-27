@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：声明应用整体组件配置。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+xmlns:tools="http://schemas.android.com/tools"：声明 tools 前缀的含义，使后面的 Android / 约束属性能被识别。 -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- 功能：声明应用使用的系统权限。
+android:name="android.permission.INTERNET"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<uses-permission android:name="android.permission.INTERNET" />
+
+    <!-- 功能：配置应用图标、名称、主题和页面。
+android:allowBackup="true"：规定应用数据是否允许参与系统备份。
+android:dataExtractionRules="@xml/data_extraction_rules"：配置此控件或资源的 dataExtractionRules 行为；该属性需符合所属组件的定义。
+android:fullBackupContent="@xml/backup_rules"：配置此控件或资源的 fullBackupContent 行为；该属性需符合所属组件的定义。
+android:icon="@mipmap/ic_launcher"：配置此控件或资源的 icon 行为；该属性需符合所属组件的定义。
+android:label="@string/app_name"：配置此控件或资源的 label 行为；该属性需符合所属组件的定义。
+android:roundIcon="@mipmap/ic_launcher_round"：配置此控件或资源的 roundIcon 行为；该属性需符合所属组件的定义。
+android:supportsRtl="true"：规定应用是否支持从右往左的布局方向。
+android:theme="@style/Theme.BMI"：为应用或页面选择主题，名称要与主题 XML 定义一致。
+tools:targetApi="31"：配置此控件或资源的 targetApi 行为；该属性需符合所属组件的定义。 -->
+<application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BMI"
+        tools:targetApi="31">
+
+        <!-- 功能：注册一个可启动的 Activity 页面。
+android:name=".MainActivity"：定义资源、组件或配置项名称，引用处要保持一致。
+android:screenOrientation="sensor"：配置此控件或资源的 screenOrientation 行为；该属性需符合所属组件的定义。
+android:exported="true"：规定其他应用能否启动此组件；启动入口与内部页面要求不同。 -->
+<activity
+            android:name=".MainActivity"
+            android:screenOrientation="sensor"
+            android:exported="true">
+            <!-- 功能：声明页面能响应的启动类型。 -->
+<intent-filter>
+                <!-- 功能：指定启动动作。
+android:name="android.intent.action.MAIN"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<action android:name="android.intent.action.MAIN" />
+                <!-- 功能：指定启动类别，LAUNCHER 表示应用图标入口。
+android:name="android.intent.category.LAUNCHER"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 功能：注册一个可启动的 Activity 页面。
+android:name=".ReportActivity"：定义资源、组件或配置项名称，引用处要保持一致。
+android:exported="false"：规定其他应用能否启动此组件；启动入口与内部页面要求不同。
+android:screenOrientation="sensor"：配置此控件或资源的 screenOrientation 行为；该属性需符合所属组件的定义。 -->
+<activity
+            android:name=".ReportActivity"
+            android:exported="false"
+            android:screenOrientation="sensor" />
+
+    </application>
+
+</manifest>

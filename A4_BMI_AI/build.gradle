@@ -1,0 +1,9 @@
+// 中文阅读说明：配置工程构建、依赖与版本；业务名称和 Android 固定配置项需要区分。
+// Top-level build file where you can add configuration options common to all sub-projects/modules.
+// 功能：声明使用的 Android 构建插件。
+plugins {
+    // 功能：指定构建插件及其版本。
+    id 'com.android.application' version '7.3.1' apply false
+    // 功能：指定构建插件及其版本。
+    id 'com.android.library' version '7.3.1' apply false
+}

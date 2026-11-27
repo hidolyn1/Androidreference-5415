@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：配置 adaptive-icon 资源或界面元素。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。 -->
+<adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 功能：配置 background 资源或界面元素。
+android:drawable="@drawable/ic_launcher_background"：配置此控件或资源的 drawable 行为；该属性需符合所属组件的定义。 -->
+<background android:drawable="@drawable/ic_launcher_background" />
+    <!-- 功能：配置 foreground 资源或界面元素。
+android:drawable="@drawable/ic_launcher_foreground"：配置此控件或资源的 drawable 行为；该属性需符合所属组件的定义。 -->
+<foreground android:drawable="@drawable/ic_launcher_foreground" />
+</adaptive-icon>
