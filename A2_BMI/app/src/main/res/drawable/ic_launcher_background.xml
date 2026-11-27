@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：定义矢量图标外观。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+android:width="108dp"：配置此控件或资源的 width 行为；该属性需符合所属组件的定义。
+android:height="108dp"：规定矢量图形的固有高度；这是 Android 系统属性。
+android:viewportWidth="108"：规定矢量图内部坐标范围的宽度。
+android:viewportHeight="108"：规定矢量图内部坐标范围的高度；不能改成 viewportAdult。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#3DDC84"：指定矢量图形填充颜色。
+android:pathData="M0,0h108v108h-108z"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。 -->
+<path
+        android:fillColor="#3DDC84"
+        android:pathData="M0,0h108v108h-108z" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M9,0L9,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M9,0L9,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,0L19,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,0L19,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M29,0L29,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M29,0L29,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M39,0L39,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M39,0L39,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M49,0L49,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M49,0L49,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M59,0L59,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M59,0L59,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M69,0L69,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M69,0L69,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M79,0L79,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M79,0L79,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M89,0L89,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M89,0L89,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M99,0L99,108"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M99,0L99,108"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,9L108,9"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,9L108,9"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,19L108,19"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,19L108,19"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,29L108,29"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,29L108,29"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,39L108,39"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,39L108,39"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,49L108,49"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,49L108,49"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,59L108,59"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,59L108,59"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,69L108,69"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,69L108,69"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,79L108,79"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,79L108,79"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,89L108,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,89L108,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M0,99L108,99"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M0,99L108,99"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,29L89,29"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,29L89,29"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,39L89,39"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,39L89,39"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,49L89,49"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,49L89,49"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,59L89,59"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,59L89,59"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,69L89,69"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,69L89,69"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M19,79L89,79"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M19,79L89,79"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M29,19L29,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M29,19L29,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M39,19L39,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M39,19L39,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M49,19L49,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M49,19L49,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M59,19L59,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M59,19L59,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M69,19L69,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M69,19L69,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#00000000"：指定矢量图形填充颜色。
+android:pathData="M79,19L79,89"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="0.8"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#33FFFFFF"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#00000000"
+        android:pathData="M79,19L79,89"
+        android:strokeWidth="0.8"
+        android:strokeColor="#33FFFFFF" />
+</vector>

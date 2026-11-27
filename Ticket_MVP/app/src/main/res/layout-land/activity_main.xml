@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：屏幕较矮时允许滚动，横竖屏均可完成输入。 -->
+<!-- 功能：允许在屏幕空间不足时滚动查看内容。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+xmlns:app="http://schemas.android.com/apk/res-auto"：声明 app 前缀的含义，使后面的 Android / 约束属性能被识别。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="match_parent"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <!-- 功能：沿用约束布局，标签在左、输入框在右，按钮位于下方。 -->
+    <!-- 功能：通过相对约束安排输入框、标签和按钮。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:paddingBottom="40dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。 -->
+<androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp">
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/textViewAdult"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:minWidth="80dp"：为标签或控件设置最小宽度，帮助对齐不同长度的文案。
+android:text="@string/ticket_adult"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="18sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:labelFor="@id/AdultET"：将标签与对应输入框关联，方便辅助阅读。
+app:layout_constraintStart_toStartOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toTopOf="@id/AdultET"：把当前控件的指定边与 @id/AdultET 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintBottom_toBottomOf="@id/AdultET"：把当前控件的指定边与 @id/AdultET 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<TextView
+            android:id="@+id/textViewAdult"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:minWidth="80dp"
+            android:text="@string/ticket_adult"
+            android:textSize="18sp"
+            android:labelFor="@id/AdultET"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/AdultET"
+            app:layout_constraintBottom_toBottomOf="@id/AdultET" />
+        <!-- 功能：成人票数只显示整数键盘；合法范围仍由 Java 检查。 -->
+        <!-- 功能：提供用户输入区域。
+android:id="@+id/AdultET"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginEnd="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginTop="64dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:minHeight="48dp"：为控件设置最小高度，帮助保持可点击区域。
+android:inputType="number"：控制输入键盘类型，不能替代 Java 中的格式和范围检查。
+app:layout_constraintStart_toEndOf="@id/textViewAdult"：把当前控件的指定边与 @id/textViewAdult 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintEnd_toEndOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toTopOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<EditText
+            android:id="@+id/AdultET"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginTop="64dp"
+            android:minHeight="48dp"
+            android:inputType="number"
+            app:layout_constraintStart_toEndOf="@id/textViewAdult"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/textViewChild"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:minWidth="80dp"：为标签或控件设置最小宽度，帮助对齐不同长度的文案。
+android:text="@string/ticket_child"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="18sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:labelFor="@id/ChildET"：将标签与对应输入框关联，方便辅助阅读。
+app:layout_constraintStart_toStartOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toTopOf="@id/ChildET"：把当前控件的指定边与 @id/ChildET 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintBottom_toBottomOf="@id/ChildET"：把当前控件的指定边与 @id/ChildET 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<TextView
+            android:id="@+id/textViewChild"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:minWidth="80dp"
+            android:text="@string/ticket_child"
+            android:textSize="18sp"
+            android:labelFor="@id/ChildET"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/ChildET"
+            app:layout_constraintBottom_toBottomOf="@id/ChildET" />
+        <!-- 功能：儿童票数位于成人票数下方，两类均允许填 0。 -->
+        <!-- 功能：提供用户输入区域。
+android:id="@+id/ChildET"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginEnd="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginTop="24dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:minHeight="48dp"：为控件设置最小高度，帮助保持可点击区域。
+android:inputType="number"：控制输入键盘类型，不能替代 Java 中的格式和范围检查。
+app:layout_constraintStart_toEndOf="@id/textViewChild"：把当前控件的指定边与 @id/textViewChild 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintEnd_toEndOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toBottomOf="@id/AdultET"：把当前控件的指定边与 @id/AdultET 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<EditText
+            android:id="@+id/ChildET"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginTop="24dp"
+            android:minHeight="48dp"
+            android:inputType="number"
+            app:layout_constraintStart_toEndOf="@id/textViewChild"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/AdultET" />
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/textViewGender"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:minWidth="80dp"：为标签或控件设置最小宽度，帮助对齐不同长度的文案。
+android:text="@string/ticket_member"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="18sp"：使用 sp 指定文字大小，适配用户字号设置。
+app:layout_constraintStart_toStartOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toTopOf="@id/memberGroup"：把当前控件的指定边与 @id/memberGroup 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintBottom_toBottomOf="@id/memberGroup"：把当前控件的指定边与 @id/memberGroup 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<TextView
+            android:id="@+id/textViewGender"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="32dp"
+            android:minWidth="80dp"
+            android:text="@string/ticket_member"
+            android:textSize="18sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="@id/memberGroup"
+            app:layout_constraintBottom_toBottomOf="@id/memberGroup" />
+        <!-- 功能：会员和非会员互斥，只能选择一项。 -->
+        <!-- 功能：让内部单选按钮只能选中一项。
+android:id="@+id/memberGroup"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginTop="24dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:orientation="horizontal"：规定内部控件横向或纵向排列。
+app:layout_constraintStart_toEndOf="@id/textViewGender"：把当前控件的指定边与 @id/textViewGender 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toBottomOf="@id/ChildET"：把当前控件的指定边与 @id/ChildET 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<RadioGroup
+            android:id="@+id/memberGroup"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal"
+            app:layout_constraintStart_toEndOf="@id/textViewGender"
+            app:layout_constraintTop_toBottomOf="@id/ChildET">
+            <!-- 功能：提供一个可选的状态。
+android:id="@+id/radioYes"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginEnd="20dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/ticket_yes"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<RadioButton
+                android:id="@+id/radioYes"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="20dp"
+                android:text="@string/ticket_yes" />
+            <!-- 功能：提供一个可选的状态。
+android:id="@+id/radioNo"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:text="@string/ticket_no"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<RadioButton
+                android:id="@+id/radioNo"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/ticket_no" />
+        </RadioGroup>
+        <!-- 功能：提供点击操作入口。
+android:id="@+id/totalBtn"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="60dp"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginEnd="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginTop="40dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/ticket_btn"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+app:layout_constraintStart_toStartOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintEnd_toEndOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toBottomOf="@id/memberGroup"：把当前控件的指定边与 @id/memberGroup 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<Button
+            android:id="@+id/totalBtn"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginTop="40dp"
+            android:text="@string/ticket_btn"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/memberGroup" />
+        <!-- 功能：提供点击操作入口。
+android:id="@+id/aboutBtn"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="60dp"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginEnd="32dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:layout_marginTop="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/btn_about"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+app:layout_constraintStart_toStartOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintEnd_toEndOf="parent"：把当前控件的指定边与 parent 对应边建立约束；删除或改名目标控件时必须同步这项引用。
+app:layout_constraintTop_toBottomOf="@id/totalBtn"：把当前控件的指定边与 @id/totalBtn 对应边建立约束；删除或改名目标控件时必须同步这项引用。 -->
+<Button
+            android:id="@+id/aboutBtn"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="32dp"
+            android:layout_marginEnd="32dp"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_about"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/totalBtn" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

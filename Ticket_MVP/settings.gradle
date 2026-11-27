@@ -1,0 +1,26 @@
+// 中文阅读说明：配置工程构建、依赖与版本；业务名称和 Android 固定配置项需要区分。
+pluginManagement {
+    // 功能：指定依赖库下载仓库。
+    repositories {
+        gradlePluginPortal()
+        // 功能：使用 Android 官方组件仓库。
+        google()
+        // 功能：使用 Maven Central 依赖仓库。
+        mavenCentral()
+    }
+}
+dependencyResolutionManagement {
+    // 功能：指定依赖库下载仓库。
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    // 功能：指定依赖库下载仓库。
+    repositories {
+        // 功能：使用 Android 官方组件仓库。
+        google()
+        // 功能：使用 Maven Central 依赖仓库。
+        mavenCentral()
+    }
+}
+// 功能：设置 Android Studio 中显示的工程名。
+rootProject.name = "Ticket"
+// 功能：将 app 模块纳入整个工程。
+include ':app'

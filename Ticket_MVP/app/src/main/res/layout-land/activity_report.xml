@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：横竖屏均显示同一套小票明细，较矮屏幕允许滚动。 -->
+<!-- 功能：允许在屏幕空间不足时滚动查看内容。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="match_parent"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。 -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <!-- 功能：按横向或纵向顺序排列子控件。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:orientation="vertical"：规定内部控件横向或纵向排列。
+android:gravity="center_horizontal"：规定控件内容在内部如何对齐。
+android:padding="24dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。 -->
+<LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+        <!-- 功能：显示标签、结果或状态文字。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:text="@string/report_title"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="24sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/report_title"
+            android:textSize="24sp" />
+        <!-- 功能：以下四个控件由 ReportActivity 填入实际数量、会员状态和总金额。 -->
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/report_adult"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="24dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:textSize="20sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:text="@string/report_placeholder"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<TextView android:id="@+id/report_adult"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="24dp" android:textSize="20sp"
+            android:text="@string/report_placeholder" />
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/report_child"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:textSize="20sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:text="@string/report_placeholder"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<TextView android:id="@+id/report_child"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="20sp"
+            android:text="@string/report_placeholder" />
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/report_member"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:textSize="20sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:text="@string/report_placeholder"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<TextView android:id="@+id/report_member"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="16dp" android:textSize="20sp"
+            android:text="@string/report_placeholder" />
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/report_total"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="20dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:textSize="24sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:textStyle="bold"：配置此控件或资源的 textStyle 行为；该属性需符合所属组件的定义。
+android:text="@string/report_placeholder"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<TextView android:id="@+id/report_total"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="20dp" android:textSize="24sp" android:textStyle="bold"
+            android:text="@string/report_placeholder" />
+    </LinearLayout>
+</ScrollView>

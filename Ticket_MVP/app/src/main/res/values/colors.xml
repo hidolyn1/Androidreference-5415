@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：集中定义可被其他文件引用的文字、颜色和样式。 -->
+<resources>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="purple_200"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="purple_200">#FFBB86FC</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="purple_500"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="purple_500">#FF6200EE</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="purple_700"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="purple_700">#FF3700B3</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="teal_200"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="teal_200">#FF03DAC5</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="teal_700"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="teal_700">#FF018786</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="black"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="black">#FF000000</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="white"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="white">#FFFFFFFF</color>
+</resources>

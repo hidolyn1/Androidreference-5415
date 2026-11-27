@@ -1,0 +1,62 @@
+<!-- 功能：定义启动图标的尺寸；height、viewportHeight 是 Android 固定属性，不能替换为成人票名称。 -->
+<!-- 功能：定义启动图标的尺寸；height、viewportHeight 是 Android 固定属性，不能替换为成人票名称。 -->
+<!-- 功能：定义启动图标的尺寸；height、viewportHeight 是 Android 固定属性，不能替换为成人票名称。 -->
+<!-- 功能：定义矢量图标外观。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+xmlns:aapt="http://schemas.android.com/aapt"：声明 aapt 前缀的含义，使后面的 Android / 约束属性能被识别。
+android:width="108dp"：配置此控件或资源的 width 行为；该属性需符合所属组件的定义。
+android:height="108dp"：规定矢量图形的固有高度；这是 Android 系统属性。
+android:viewportWidth="108"：规定矢量图内部坐标范围的宽度。
+android:viewportHeight="108"：规定矢量图内部坐标范围的高度；不能改成 viewportAdult。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928…"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。 -->
+<path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
+        <!-- 功能：配置 aapt:attr 资源或界面元素。
+name="android:fillColor"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<aapt:attr name="android:fillColor">
+            <!-- 功能：配置 gradient 资源或界面元素。
+android:endX="85.84757"：配置此控件或资源的 endX 行为；该属性需符合所属组件的定义。
+android:endY="92.4963"：配置此控件或资源的 endY 行为；该属性需符合所属组件的定义。
+android:startX="42.9492"：配置此控件或资源的 startX 行为；该属性需符合所属组件的定义。
+android:startY="49.59793"：配置此控件或资源的 startY 行为；该属性需符合所属组件的定义。
+android:type="linear"：配置此控件或资源的 type 行为；该属性需符合所属组件的定义。 -->
+<gradient
+                android:endX="85.84757"
+                android:endY="92.4963"
+                android:startX="42.9492"
+                android:startY="49.59793"
+                android:type="linear">
+                <!-- 功能：定义主题属性或菜单中的一个操作项。
+android:color="#44000000"：指定颜色值。
+android:offset="0.0"：配置此控件或资源的 offset 行为；该属性需符合所属组件的定义。 -->
+<item
+                    android:color="#44000000"
+                    android:offset="0.0" />
+                <!-- 功能：定义主题属性或菜单中的一个操作项。
+android:color="#00000000"：指定颜色值。
+android:offset="1.0"：配置此控件或资源的 offset 行为；该属性需符合所属组件的定义。 -->
+<item
+                    android:color="#00000000"
+                    android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- 功能：定义矢量图形的一段轮廓。
+android:fillColor="#FFFFFF"：指定矢量图形填充颜色。
+android:fillType="nonZero"：配置此控件或资源的 fillType 行为；该属性需符合所属组件的定义。
+android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-…"：定义图标的矢量路径坐标，只影响图形外观，不参与业务计算。
+android:strokeWidth="1"：配置此控件或资源的 strokeWidth 行为；该属性需符合所属组件的定义。
+android:strokeColor="#00000000"：配置此控件或资源的 strokeColor 行为；该属性需符合所属组件的定义。 -->
+<path
+        android:fillColor="#FFFFFF"
+        android:fillType="nonZero"
+        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
+        android:strokeWidth="1"
+        android:strokeColor="#00000000" />
+</vector>

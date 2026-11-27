@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：集中定义可被其他文件引用的文字、颜色和样式。 -->
+<resources>
+    <!-- 功能：统一提供购票业务的界面文字、错误提示和小票格式。 -->
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="app_name"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="app_name">购票计算器</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_adult"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_adult">成人票数</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_child"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_child">儿童票数</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_member"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_member">是否会员</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_yes"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_yes">是</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_no"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_no">否</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_btn"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_btn">计算总金额</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_result"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_result">总金额</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_warning">请填写成人票数和儿童票数。</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_member_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_member_warning">请选择会员或非会员。</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="ticket_invalid_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="ticket_invalid_warning">每类票数须为 0～20 的整数，两类合计须为 1～20 张。</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_about"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_about">关于购票计算器</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_exit"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_exit">退出</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_wiki"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_wiki">票价说明</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_reset"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_reset">清空输入</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="about_button"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="about_button">票价说明</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="about_msg"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="about_msg">成人票每张 45 元，儿童票每张 25 元，会员总价九折。长按计算按钮可打开清空菜单。</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="btn_about"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="btn_about">票价说明</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="report_title"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="report_title">购票小票</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="report_adult_value"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="report_adult_value">成人票：%1$d 张</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="report_child_value"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="report_child_value">儿童票：%1$d 张</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="report_member_value"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="report_member_value">会员：%1$s</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="report_total_value"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="report_total_value">总金额：%1$.2f 元</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="report_placeholder"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="report_placeholder">—</string>
+</resources>
