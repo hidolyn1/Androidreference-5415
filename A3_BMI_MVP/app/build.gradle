@@ -1,0 +1,88 @@
+// 中文阅读说明：配置工程构建、依赖与版本；业务名称和 Android 固定配置项需要区分。
+// 功能：声明使用的 Android 构建插件。
+plugins {
+    // 功能：指定构建插件及其版本。
+    id 'com.android.application'
+}
+
+// 功能：指定构建插件及其版本。
+android {
+    // 功能：决定生成的 R / BuildConfig 所属包，要与业务 Java 使用的包配合。
+    namespace 'com.example.bmi'
+    // 功能：选择用于编译的 Android API 版本。
+    compileSdk 32
+
+    defaultConfig {
+        // 功能：决定安装到手机上的应用身份，不等于页面显示名称。
+        applicationId "com.example.bmi"
+        // 功能：规定能够安装应用的最低 Android API 版本。
+        minSdk 21
+        // 功能：声明应用按哪个 Android 版本的行为规则运行。
+        targetSdk 32
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    // 功能：配置 debug / release 等构建类型。
+    buildTypes {
+        release {
+            // 功能：规定是否启用压缩与混淆。
+            minifyEnabled false
+            // 功能：指定代码压缩与混淆规则文件。
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    // Three architecture versions, selectable via Build Variants.
+    // 功能：定义产品变体的分类维度。
+    flavorDimensions "arch"
+    // 功能：声明可选择的产品变体；本资料的 MVP 工程运行 mvpDebug。
+    productFlavors {
+        mvp {
+            dimension "arch"
+            // 功能：决定安装到手机上的应用身份，不等于页面显示名称。
+            applicationIdSuffix ".mvp"
+        }
+        mvvm {
+            dimension "arch"
+            // 功能：决定安装到手机上的应用身份，不等于页面显示名称。
+            applicationIdSuffix ".mvvm"
+        }
+        mvi {
+            dimension "arch"
+            // 功能：决定安装到手机上的应用身份，不等于页面显示名称。
+            applicationIdSuffix ".mvi"
+        }
+    }
+
+    compileOptions {
+        // 功能：规定 Java 源码语言兼容级别，不等于运行 Gradle 的 JDK 版本。
+        sourceCompatibility JavaVersion.VERSION_1_8
+        // 功能：规定编译后的 Java 字节码兼容级别。
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+
+dependencies {
+    // 功能：加入应用运行需要的依赖库。
+    implementation 'androidx.appcompat:appcompat:1.4.1'
+    // 功能：加入应用运行需要的依赖库。
+    implementation 'com.google.android.material:material:1.6.1'
+    // 功能：加入应用运行需要的依赖库。
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // Lifecycle (ViewModel + LiveData) for the MVVM flavor.
+    // 功能：加入应用运行需要的依赖库。
+    implementation 'androidx.lifecycle:lifecycle-viewmodel:2.5.1'
+    // 功能：加入应用运行需要的依赖库。
+    implementation 'androidx.lifecycle:lifecycle-livedata:2.5.1'
+
+    // 功能：加入本机单元测试使用的依赖库。
+    testImplementation 'junit:junit:4.13.2'
+    // 功能：加入设备端测试使用的依赖库。
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    // 功能：加入设备端测试使用的依赖库。
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}

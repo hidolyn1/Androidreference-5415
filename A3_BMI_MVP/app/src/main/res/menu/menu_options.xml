@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：定义选项菜单或长按菜单。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+xmlns:app="http://schemas.android.com/apk/res-auto"：声明 app 前缀的含义，使后面的 Android / 约束属性能被识别。 -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!-- 功能：定义主题属性或菜单中的一个操作项。
+android:id="@+id/menu_about"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:title="@string/menu_about"：配置此控件或资源的 title 行为；该属性需符合所属组件的定义。
+app:showAsAction="never"：规定菜单项是否显示在工具栏，never 表示放入更多菜单。 -->
+<item
+        android:id="@+id/menu_about"
+        android:title="@string/menu_about"
+        app:showAsAction="never" />
+
+    <!-- 功能：定义主题属性或菜单中的一个操作项。
+android:id="@+id/menu_exit"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:title="@string/menu_exit"：配置此控件或资源的 title 行为；该属性需符合所属组件的定义。
+app:showAsAction="never"：规定菜单项是否显示在工具栏，never 表示放入更多菜单。 -->
+<item
+        android:id="@+id/menu_exit"
+        android:title="@string/menu_exit"
+        app:showAsAction="never" />
+</menu>
