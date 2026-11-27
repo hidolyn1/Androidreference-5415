@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：集中定义可被其他文件引用的文字、颜色和样式。 -->
+<resources>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_height"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_height">Height (cm)</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_weight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_weight">Weight (kg)</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_age"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_age">Age (years)</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_gender"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_gender">Gender:</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_male"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_male">Male</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_female"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_female">Female</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_btn"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_btn">See BMI Report Now</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_result"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_result">Your BMI value is</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_warning">Height/Weight/Age cannot be empty.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_gender_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_gender_warning">Please select a gender.</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_underweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_underweight">Underweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_normal"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_normal">Normal range</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_overweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_overweight">Overweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="adult_obese"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="adult_obese">Obese</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_severe_underweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_severe_underweight">Severely Underweight!\nPlease consult a doctor.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_underweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_underweight">Underweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_normal"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_normal">Acceptable Weight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_overweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_overweight">Overweight</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="child_severe_overweight"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="child_severe_overweight">Severely Overweight!\nPlease consult a doctor.</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_about"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_about">About BMI</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_exit"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_exit">Exit</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_wiki"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_wiki">BMI Wiki</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="menu_reset"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="menu_reset">Clear Inputs</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="about_button"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="about_button">About BMI</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="about_msg"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="about_msg">BMI = Mass Body Index = Height (m) / Weight (kg) ^ 2.\nBMI between 20 and 25 is fit.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="btn_about"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="btn_about">About BMI</string>
+
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="llm_loading"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="llm_loading">Consulting AI...</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="llm_error"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="llm_error">Failed to get AI advice: %1$s</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="llm_title"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="llm_title">AI Health Advice</string>
+</resources>

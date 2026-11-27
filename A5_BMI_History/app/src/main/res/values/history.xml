@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：集中定义可被其他文件引用的文字、颜色和样式。 -->
+<resources>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="history_muted"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="history_muted">#757575</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="history_line"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="history_line">@color/purple_500</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="history_grid"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="history_grid">#DDDDDD</color>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="record_date"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="record_date">Record date</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="record_date_hint"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="record_date_hint">Tap to select today or a past date</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="record_date_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="record_date_warning">Please select today or an earlier date.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="record_date_value"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="record_date_value">Record date: %1$s</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="bmi_invalid_warning"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="bmi_invalid_warning">Enter positive height and weight, and a positive whole-number age.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_title"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_title">BMI History</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_button"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_button">View BMI History</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_heading"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_heading">Your BMI over time</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_subtitle"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_subtitle">Select a record date on the input screen to add past results. Each date keeps the latest result.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_latest_label"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_latest_label">Latest BMI</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_change_label"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_change_label">Change since first</string>
+    <!-- 功能：定义随数量变化的文字。
+name="history_days"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<plurals name="history_days"><!-- 功能：定义主题属性或菜单中的一个操作项。
+quantity="one"：配置此控件或资源的 quantity 行为；该属性需符合所属组件的定义。 -->
+<item quantity="one">%1$d recorded day</item><!-- 功能：定义主题属性或菜单中的一个操作项。
+quantity="other"：配置此控件或资源的 quantity 行为；该属性需符合所属组件的定义。 -->
+<item quantity="other">%1$d recorded days</item></plurals>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_no_change"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_no_change">—</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_date_range"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_date_range">%1$s — %2$s</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_chart_title"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_chart_title">BMI trend</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_chart_note"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_chart_note">BMI (kg/m²) · Date (MM/DD)\nEach dot is a saved day. Gaps reflect elapsed days. Swipe to see more.</string>
+    <!-- 功能：定义随数量变化的文字。
+name="history_chart_description"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<plurals name="history_chart_description"><!-- 功能：定义主题属性或菜单中的一个操作项。
+quantity="one"：配置此控件或资源的 quantity 行为；该属性需符合所属组件的定义。 -->
+<item quantity="one">BMI chart with %1$d day, from %2$s to %3$s. Latest BMI: %4$.2f.</item><!-- 功能：定义主题属性或菜单中的一个操作项。
+quantity="other"：配置此控件或资源的 quantity 行为；该属性需符合所属组件的定义。 -->
+<item quantity="other">BMI chart with %1$d days, from %2$s to %3$s. Latest BMI: %4$.2f.</item></plurals>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_daily_results"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_daily_results">Daily results · Latest first</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_row_details"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_row_details">%1$.1f kg · %2$.1f cm</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_row_bmi"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_row_bmi">BMI %1$.2f</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_empty"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_empty">No BMI results yet.\nChoose a record date and calculate your BMI. You can select past dates to enter a month of results.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_loading"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_loading">Loading your history…</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_saving"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_saving">Saving result…</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_save_error"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_save_error">Could not save your BMI result. Please try again.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_load_error"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_load_error">Could not load your history. Please try again.</string>
+    <!-- 功能：定义一项可通过 R.string 或 @string 使用的界面文字。
+name="history_retry"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<string name="history_retry">Try again</string>
+</resources>

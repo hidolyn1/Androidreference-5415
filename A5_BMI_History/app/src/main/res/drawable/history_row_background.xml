@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：定义控件背景形状。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。 -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 功能：配置 solid 资源或界面元素。
+android:color="@android:color/transparent"：指定颜色值。 -->
+<solid android:color="@android:color/transparent" />
+</shape>

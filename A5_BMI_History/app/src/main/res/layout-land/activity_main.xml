@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：按横向或纵向顺序排列子控件。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+xmlns:tools="http://schemas.android.com/tools"：声明 tools 前缀的含义，使后面的 Android / 约束属性能被识别。
+xmlns:app="http://schemas.android.com/apk/res-auto"：声明 app 前缀的含义，使后面的 Android / 约束属性能被识别。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="match_parent"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:orientation="horizontal"：规定内部控件横向或纵向排列。
+android:padding="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+tools:context=".MainActivity"：配置此控件或资源的 context 行为；该属性需符合所属组件的定义。 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <!-- 功能：显示图标或分类图片。
+android:id="@+id/imageView"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_weight="1"：在 LinearLayout 中分配剩余空间比例；这里的 weight 不是用户体重。
+app:srcCompat="@drawable/icon_128"：指定兼容方式加载的图片资源。 -->
+<ImageView
+        android:id="@+id/imageView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        app:srcCompat="@drawable/icon_128" />
+
+    <!-- 功能：允许在屏幕空间不足时滚动查看内容。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="match_parent"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_weight="2"：在 LinearLayout 中分配剩余空间比例；这里的 weight 不是用户体重。
+android:paddingStart="24dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。 -->
+<ScrollView
+        android:layout_width="0dp"
+        android:layout_height="match_parent"
+        android:layout_weight="2"
+        android:paddingStart="24dp">
+
+        <!-- 功能：按横向或纵向顺序排列子控件。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:orientation="vertical"：规定内部控件横向或纵向排列。 -->
+<LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- 功能：显示标签、结果或状态文字。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:labelFor="@id/dateET"：将标签与对应输入框关联，方便辅助阅读。
+android:text="@string/record_date"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="16sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:labelFor="@id/dateET"
+                android:text="@string/record_date"
+                android:textSize="16sp" />
+
+            <!-- 功能：提供用户输入区域。
+android:id="@+id/dateET"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:minHeight="48dp"：为控件设置最小高度，帮助保持可点击区域。
+android:clickable="true"：配置此控件或资源的 clickable 行为；该属性需符合所属组件的定义。
+android:focusable="false"：配置此控件或资源的 focusable 行为；该属性需符合所属组件的定义。
+android:inputType="none"：控制输入键盘类型，不能替代 Java 中的格式和范围检查。
+android:importantForAutofill="no"：配置此控件或资源的 importantForAutofill 行为；该属性需符合所属组件的定义。
+android:saveEnabled="false"：配置此控件或资源的 saveEnabled 行为；该属性需符合所属组件的定义。
+android:contentDescription="@string/record_date_hint"：配置此控件或资源的 contentDescription 行为；该属性需符合所属组件的定义。 -->
+<EditText
+                android:id="@+id/dateET"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:clickable="true"
+                android:focusable="false"
+                android:inputType="none"
+                android:importantForAutofill="no"
+                android:saveEnabled="false"
+                android:contentDescription="@string/record_date_hint" />
+
+            <!-- 功能：显示标签、结果或状态文字。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:text="@string/bmi_height"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="16sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/bmi_height"
+                android:textSize="16sp" />
+
+            <!-- 功能：提供用户输入区域。
+android:id="@+id/heightET"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:inputType="numberDecimal"：控制输入键盘类型，不能替代 Java 中的格式和范围检查。 -->
+<EditText
+                android:id="@+id/heightET"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal" />
+
+            <!-- 功能：显示标签、结果或状态文字。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="8dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/bmi_weight"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="16sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/bmi_weight"
+                android:textSize="16sp" />
+
+            <!-- 功能：提供用户输入区域。
+android:id="@+id/weightET"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:inputType="numberDecimal"：控制输入键盘类型，不能替代 Java 中的格式和范围检查。 -->
+<EditText
+                android:id="@+id/weightET"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="numberDecimal" />
+
+            <!-- 功能：显示标签、结果或状态文字。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="8dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/bmi_age"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="16sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/bmi_age"
+                android:textSize="16sp" />
+
+            <!-- 功能：提供用户输入区域。
+android:id="@+id/ageET"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:inputType="number"：控制输入键盘类型，不能替代 Java 中的格式和范围检查。 -->
+<EditText
+                android:id="@+id/ageET"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:inputType="number" />
+
+            <!-- 功能：显示标签、结果或状态文字。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="8dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/bmi_gender"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。
+android:textSize="16sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/bmi_gender"
+                android:textSize="16sp" />
+
+            <!-- 功能：让内部单选按钮只能选中一项。
+android:id="@+id/genderGroup"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:orientation="horizontal"：规定内部控件横向或纵向排列。 -->
+<RadioGroup
+                android:id="@+id/genderGroup"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <!-- 功能：提供一个可选的状态。
+android:id="@+id/radioMale"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginEnd="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/bmi_male"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<RadioButton
+                    android:id="@+id/radioMale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:text="@string/bmi_male" />
+
+                <!-- 功能：提供一个可选的状态。
+android:id="@+id/radioFemale"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:text="@string/bmi_female"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<RadioButton
+                    android:id="@+id/radioFemale"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/bmi_female" />
+            </RadioGroup>
+
+            <!-- 功能：提供点击操作入口。
+android:id="@+id/reportBtn"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/bmi_btn"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<Button
+                android:id="@+id/reportBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="@string/bmi_btn" />
+
+            <!-- 功能：提供点击操作入口。
+android:id="@+id/historyBtn"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="8dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/history_button"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<Button
+                android:id="@+id/historyBtn"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="@string/history_button" />
+
+            <!-- 功能：提供点击操作入口。
+android:id="@+id/aboutBtn"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="8dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:text="@string/btn_about"：指定显示文字或引用的字符串资源；业务变化时检查内容和中英文版本。 -->
+<Button android:id="@+id/aboutBtn"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="8dp" android:text="@string/btn_about" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

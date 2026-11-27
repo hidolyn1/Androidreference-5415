@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：集中定义可被其他文件引用的文字、颜色和样式。 -->
+<resources>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="history_muted"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="history_muted">#BDBDBD</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="history_line"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="history_line">@color/purple_200</color>
+    <!-- 功能：定义供主题或控件复用的颜色。
+name="history_grid"：定义资源、组件或配置项名称，引用处要保持一致。 -->
+<color name="history_grid">#444444</color>
+</resources>

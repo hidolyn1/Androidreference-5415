@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 功能：按横向或纵向顺序排列子控件。
+xmlns:android="http://schemas.android.com/apk/res/android"：声明 android 前缀的含义，使后面的 Android / 约束属性能被识别。
+android:layout_width="match_parent"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:orientation="horizontal"：规定内部控件横向或纵向排列。
+android:gravity="center_vertical"：规定控件内容在内部如何对齐。
+android:padding="16dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:background="@drawable/history_row_background"：配置此控件或资源的 background 行为；该属性需符合所属组件的定义。 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="horizontal" android:gravity="center_vertical"
+    android:padding="16dp" android:background="@drawable/history_row_background">
+    <!-- 功能：按横向或纵向顺序排列子控件。
+android:layout_width="0dp"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_weight="1"：在 LinearLayout 中分配剩余空间比例；这里的 weight 不是用户体重。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:orientation="vertical"：规定内部控件横向或纵向排列。 -->
+<LinearLayout android:layout_width="0dp" android:layout_weight="1"
+        android:layout_height="wrap_content" android:orientation="vertical">
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/historyRowDate"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:textSize="18sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView android:id="@+id/historyRowDate"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:textSize="18sp" />
+        <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/historyRowDetails"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginTop="4dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:textColor="?android:attr/textColorSecondary"：配置此控件或资源的 textColor 行为；该属性需符合所属组件的定义。
+android:textSize="14sp"：使用 sp 指定文字大小，适配用户字号设置。 -->
+<TextView android:id="@+id/historyRowDetails"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:layout_marginTop="4dp" android:textColor="?android:attr/textColorSecondary" android:textSize="14sp" />
+    </LinearLayout>
+    <!-- 功能：显示标签、结果或状态文字。
+android:id="@+id/historyRowBmi"：给控件或资源定义名字；Java R.id 和其他约束引用必须使用同名 ID。
+android:layout_width="wrap_content"：规定控件宽度；0dp 在约束布局中配合左右约束，在 LinearLayout 中可能配合 weight 分配空间。
+android:layout_height="wrap_content"：规定控件高度；这是 Android 固定属性名，不可替换成成人票等业务名。
+android:layout_marginStart="12dp"：设置外侧间距或内部留白，使控件保持指定的排列距离。
+android:textColor="?android:attr/textColorPrimary"：配置此控件或资源的 textColor 行为；该属性需符合所属组件的定义。
+android:textSize="18sp"：使用 sp 指定文字大小，适配用户字号设置。
+android:textStyle="bold"：配置此控件或资源的 textStyle 行为；该属性需符合所属组件的定义。 -->
+<TextView android:id="@+id/historyRowBmi"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginStart="12dp" android:textColor="?android:attr/textColorPrimary"
+        android:textSize="18sp" android:textStyle="bold" />
+</LinearLayout>
